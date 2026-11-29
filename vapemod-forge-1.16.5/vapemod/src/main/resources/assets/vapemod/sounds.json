@@ -1,0 +1,12 @@
+{
+  "vape_inhale":  { "subtitle": "subtitles.vapemod.vape_inhale",
+    "sounds": [ { "name": "minecraft:block.bubble_column.upwards_ambient", "type": "event", "pitch": 1.3, "volume": 0.9 } ] },
+  "vape_exhale":  { "subtitle": "subtitles.vapemod.vape_exhale",
+    "sounds": [ { "name": "minecraft:block.fire.extinguish", "type": "event", "pitch": 1.6, "volume": 0.7 } ] },
+  "vape_refill":  { "subtitle": "subtitles.vapemod.vape_refill",
+    "sounds": [ { "name": "minecraft:item.bottle.fill", "type": "event", "pitch": 1.1 } ] },
+  "cigar_light":  { "subtitle": "subtitles.vapemod.cigar_light",
+    "sounds": [ { "name": "minecraft:item.flintandsteel.use", "type": "event" } ] },
+  "cigar_puff":   { "subtitle": "subtitles.vapemod.cigar_puff",
+    "sounds": [ { "name": "minecraft:block.fire.ambient", "type": "event", "pitch": 1.2, "volume": 0.6 } ] }
+}
