@@ -1,0 +1,21 @@
+{
+  "itemGroup.vapemod": "Vape Mod",
+  "item.vapemod.vape": "Vape",
+  "item.vapemod.vape_refill": "Vape Refill",
+  "item.vapemod.cigar": "Cigar",
+  "item.vapemod.cigar_pack": "Cigar Pack",
+  "tooltip.vapemod.vape": "Hold right-click to inhale, release to blow smoke.",
+  "tooltip.vapemod.vape_refill_hint": "Refill with a Vape Refill in your other hand.",
+  "tooltip.vapemod.refill": "Hold a Vape in your other hand and right-click.",
+  "tooltip.vapemod.cigar": "Hold right-click to smoke it.",
+  "tooltip.vapemod.cigar_pack": "Right-click to open: contains 10 cigars.",
+  "message.vapemod.empty": "Out of juice! Use a Vape Refill with the vape in your other hand.",
+  "message.vapemod.refilled": "Vape refilled!",
+  "message.vapemod.full": "Your vape is already full.",
+  "message.vapemod.need_vape": "Hold a vape in your other hand.",
+  "subtitles.vapemod.vape_inhale": "Vape inhales",
+  "subtitles.vapemod.vape_exhale": "Smoke blown out",
+  "subtitles.vapemod.vape_refill": "Vape refilled",
+  "subtitles.vapemod.cigar_light": "Cigar lit",
+  "subtitles.vapemod.cigar_puff": "Cigar crackles"
+}
